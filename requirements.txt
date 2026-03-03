@@ -1,0 +1,29 @@
+# Big Data & PySpark
+pyspark==3.5.0
+pyarrow>=14.0.0
+hdfs>=2.7.0
+
+# Core scientific stack
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.2
+statsmodels>=0.14
+
+# Machine Learning
+xgboost>=1.7
+tensorflow>=2.15
+keras>=2.15
+
+# Jupyter environment
+jupyterlab>=4.0
+notebook>=7.0
+
+# NLP & Utilities
+nltk>=3.8
+wordcloud>=1.9
+
+# Tracking & Visualisation
+mlflow>=2.0
+plotly>=5.18
